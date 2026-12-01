@@ -96,7 +96,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-050811?style=for-the-badge&logo=linkedin&logoColor=00FF66" alt="LinkedIn Connect" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://dynamic-trifle-5a321e.netlify.app/" target="_blank">
+  <a href="https://newport-chi-nine.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-050811?style=for-the-badge&logo=googlechrome&logoColor=00FF66" alt="Portfolio Website" />
   </a>
   &nbsp;&nbsp;
