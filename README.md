@@ -1,3 +1,10 @@
+<!--
+  GITHUB PROFILE README
+  Designed for: Abdul Kani B.
+  Aesthetic: Adaptive Neofetch ASCII Header + Cyber-Green SOC Dashboard
+-->
+
+<div align="center">
 <a href="https://www.linkedin.com/in/abdul-kani-b-3b89aa332/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
@@ -5,35 +12,20 @@
     <img alt="Abdul Kani B - GitHub profile" src="light_mode.svg">
   </picture>
 </a>
-
-<!--
-  WORLD-CLASS GITHUB PROFILE README
-  Designed for: Abdul Kani B.
-  Aesthetic: Premium SOC Dashboard / Cyber-Green Terminal (ScamON Theme)
-  Theme: Neon Cyber-Green, Amber, Dark Slate, Black
--->
+</div>
 
 <div align="center">
   <!-- Minimalist Visitor Counter Badge -->
   <img src="https://komarev.com/ghpvc/?username=abdulkani007&style=flat-square&label=VISITORS&color=00ff66&labelColor=050811" alt="Visitor Counter" />
 </div>
 
-<!-- 01 / Premium Animated Hero Banner Header -->
-<p align="center">
-  <img src="assets/hero-banner.svg" width="100%" alt="Abdul Kani SOC Banner" />
-</p>
-
-<!-- 02 / Animated Terminal Console (Whoami / Skills / Projects Index) -->
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="SOC Terminal Session" />
-</p>
-
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Divider Line" />
 </p>
 
+<!-- ================= AI NEURAL NETWORK ================= -->
 <p align="center">
-  <img src="assets/ai-network.svg" width="60%" style="border-radius: 4px;" alt="AI Neural Network Graph" />
+  <img src="assets/ai-network.svg" width="60%" alt="AI Neural Network Graph" />
 </p>
 
 <p align="center">
@@ -72,7 +64,7 @@
   <img src="assets/coding-stats.svg" width="100%" alt="Coding Metrics Dashboard" />
 </p>
 
-<div align="center" style="margin-top: 10px;">
+<div align="center">
   <a href="https://leetcode.com/u/Abdulkani_007/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-050811?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
   </a>
