@@ -4,6 +4,11 @@
   Aesthetic: Adaptive Neofetch ASCII Header + Cyber-Green SOC Dashboard
 -->
 
+<!-- ================= TOP PROFILE BANNER ================= -->
+<p align="center">
+  <img src="assets/Cyber-Tech%20Abdul%20Kani%20Banner.png" width="100%" alt="Abdul Kani - AI • Full Stack • Innovation" />
+</p>
+
 <div align="center">
 <a href="https://www.linkedin.com/in/abdul-kani-b-3b89aa332/">
   <picture>
