@@ -49,27 +49,9 @@
   <img src="assets/divider.svg" width="100%" alt="Divider Line" />
 </p>
 
-<!-- ================= OPERATIONAL HISTORY ================= -->
-<p align="center">
-  <img src="assets/history.svg" width="100%" alt="Operational History Logs" />
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="Divider Line" />
-</p>
-
 <!-- ================= SKILLS MATRIX (ICON DASHBOARD) ================= -->
 <p align="center">
   <img src="assets/skills-dashboard.svg" width="100%" alt="Skills Matrix Dashboard" />
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="Divider Line" />
-</p>
-
-<!-- ================= ACHIEVEMENTS CONSOLE ================= -->
-<p align="center">
-  <img src="assets/achievements.svg" width="100%" alt="Competitive Hackathon Achievements" />
 </p>
 
 <p align="center">
